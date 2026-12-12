@@ -116,7 +116,6 @@ This is the Day 06 idea (embeddings, similarity, put the best text into the prom
 - **First version was too slow and too complex.** It combined a planner, an MCP server, log tools and an AI that proposed lessons, which made about six model calls per run on a CPU-only laptop. I rebuilt it as two files, with one model call and one small embedding call per question, and saved facts by hand.
 - **A vague lesson was not recalled.** "The database connection pool is saturated." scored 0.47 against "The orders API is slow again", below my limit of 0.5. The fix is facts that name the service and the cause, and a limit chosen from the printed scores.
 - **The word "None" leaked into an answer.** The prompt said "None" for "no earlier findings" and the model repeated it. The final version leaves the memory part out of the prompt when nothing is recalled.
-- **Too many facts were recalled.** With a limit of 0.5, all three facts came back (screenshot 2). Setting it to 0.7, from the printed scores, kept only the right one (screenshot 3).
 - **The model repeated the saved notes instead of answering.** The prompt put the notes before the question under a header that looked like an answer. I moved the question first and told the model to answer in its own words.
 - **The date was misleading.** The note date was the day I saved it, not the incident date. The prompt now says "saved on", and the incident date goes inside the fact itself.
 
