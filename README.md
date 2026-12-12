@@ -64,6 +64,7 @@ ollama run qwen3:1.7b
 | [Day 09](./Day09-autonomous-agents) | Autonomous agent: plans, calls MCP tools, remembers results, and finishes with an answer | ✅ |
 | [Day 10](./Day10-agent-planning) | Agent planning: plan first, then execute tasks | ✅ |
 | [Day 11](./Day11-memory-engineering) | Memory: save facts and recall them with embeddings | ✅ |
+| [Day 12](./Day12-advanced-rag) | Advanced RAG: chunking, hybrid search and a retrieval test | ✅ |
 
 ## Author
 Ajit Kumar Satapathy
