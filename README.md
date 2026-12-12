@@ -63,6 +63,7 @@ ollama run qwen3:1.7b
 | [Day 08](./Day08-mcp-basics) | MCP basics: the agent discovers and calls tools from an MCP server | ✅ |
 | [Day 09](./Day09-autonomous-agents) | Autonomous agent: plans, calls MCP tools, remembers results, and finishes with an answer | ✅ |
 | [Day 10](./Day10-agent-planning) | Agent planning: plan first, then execute tasks | ✅ |
+| [Day 11](./Day11-memory-engineering) | Memory: save facts and recall them with embeddings | ✅ |
 
 ## Author
 Ajit Kumar Satapathy

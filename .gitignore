@@ -3,4 +3,5 @@
 __pycache__/
 *.pyc
 .vscode/
-/Day08-mcp-basics/debugging-notes.md
+/Day08-mcp-basics/debugging-notes.mdmemory.db
+memory.json
