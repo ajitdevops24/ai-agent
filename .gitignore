@@ -6,3 +6,5 @@ __pycache__/
 /Day08-mcp-basics/debugging-notes.mdmemory.db
 memory.json
 index.json
+agent.log
+output/

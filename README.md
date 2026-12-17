@@ -67,6 +67,7 @@ ollama run qwen3:1.7b
 | [Day 12](./Day12-advanced-rag) | Advanced RAG: chunking, hybrid search and a retrieval test | ✅ |
 | [Day 13](./Day13-mcp-in-depth) | MCP in depth: one agent, several MCP servers (stdio and HTTP), resources and a multi-step loop | ✅ |
 | [Day 14](./Day14-multi-agent) | Multi-agent system: research, coding and review agents with a manager and a revision loop | ✅ |
+| [Day 15](./Day15-production-agents) | Production-ready agents: config, retries, validation, logging and enforced permissions | ✅ |
 
 ## Author
 Ajit Kumar Satapathy
