@@ -66,6 +66,7 @@ ollama run qwen3:1.7b
 | [Day 11](./Day11-memory-engineering) | Memory: save facts and recall them with embeddings | ✅ |
 | [Day 12](./Day12-advanced-rag) | Advanced RAG: chunking, hybrid search and a retrieval test | ✅ |
 | [Day 13](./Day13-mcp-in-depth) | MCP in depth: one agent, several MCP servers (stdio and HTTP), resources and a multi-step loop | ✅ |
+| [Day 14](./Day14-multi-agent) | Multi-agent system: research, coding and review agents with a manager and a revision loop | ✅ |
 
 ## Author
 Ajit Kumar Satapathy
