@@ -44,8 +44,11 @@ ollama run qwen3:1.7b
 **Days 14-15: Advanced and Production-Ready Agents**
 - Multi-agent systems, orchestration, making agents production-ready
 
-**Days 16-18: Agent Engineering Frameworks**
-- LangChain, LangGraph, CrewAI
+**Days 16-17: Agent Engineering Frameworks**
+- LangGraph and CrewAI
+
+**Day 18: Autonomous Research Agent**
+- Search, read, verify evidence and write a grounded report
 
 **Days 19-21: Research Agent and Capstone**
 - AI Research Agent, deployment, capstone: Research AI Agent Platform
@@ -70,6 +73,7 @@ ollama run qwen3:1.7b
 | [Day 15](./Day15-production-agents) | Production-ready agents: config, retries, validation, logging and enforced permissions | ✅ |
 | [Day 16](./Day16-langgraph-approval) | LangGraph agent with human approval: a graph that pauses before every tool call | ✅ |
 | [Day 17](./Day17-crewai) | CrewAI sequential multi-agent workflow: checker, coder and reviewer with MCP tools | ✅ |
+| [Day 18](./Day18-research-agent) | Autonomous research agent: search, read, verify evidence and write a grounded report | ✅ |
 
 ## Author
 Ajit Kumar Satapathy

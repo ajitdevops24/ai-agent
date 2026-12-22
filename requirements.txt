@@ -5,3 +5,5 @@ langgraph
 crewai
 chromadb
 ollama
+requests
+beautifulsoup4
