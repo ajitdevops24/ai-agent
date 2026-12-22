@@ -69,6 +69,7 @@ ollama run qwen3:1.7b
 | [Day 14](./Day14-multi-agent) | Multi-agent system: research, coding and review agents with a manager and a revision loop | ✅ |
 | [Day 15](./Day15-production-agents) | Production-ready agents: config, retries, validation, logging and enforced permissions | ✅ |
 | [Day 16](./Day16-langgraph-approval) | LangGraph agent with human approval: a graph that pauses before every tool call | ✅ |
+| [Day 17](./Day17-crewai) | CrewAI sequential multi-agent workflow: checker, coder and reviewer with MCP tools | ✅ |
 
 ## Author
 Ajit Kumar Satapathy

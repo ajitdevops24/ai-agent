@@ -2,3 +2,6 @@ openai
 python-dotenv
 fastmcp
 langgraph
+crewai
+chromadb
+ollama
