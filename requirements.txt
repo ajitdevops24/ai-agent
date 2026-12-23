@@ -1,6 +1,11 @@
 openai
 python-dotenv
 fastmcp
+langchain
+langchain-core
+langchain-mcp-adapters
+langchain-ollama
+langchain-text-splitters
 langgraph
 crewai
 chromadb

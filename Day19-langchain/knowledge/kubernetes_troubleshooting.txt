@@ -1,0 +1,19 @@
+Kubernetes Troubleshooting Runbook
+
+Pod stuck in Pending
+A Pod stays in Pending when the scheduler cannot place it on a node. Run kubectl describe pod and read the Events section. Common causes are not enough CPU or memory on the nodes, a node selector or taint that no node matches, and a PersistentVolumeClaim that is not bound. Fix the cause or add capacity, and the Pod is scheduled automatically.
+
+CrashLoopBackOff
+The container starts, crashes and is restarted again and again, and Kubernetes waits longer between each restart. Run kubectl logs with the previous flag to see why the last container crashed. Typical causes are a missing environment variable, a wrong command, a failing database connection, or a bug in the application at startup.
+
+ImagePullBackOff
+Kubernetes cannot download the container image. Check the image name and tag for typos, check that the tag exists in the registry, and check the imagePullSecret if the registry is private.
+
+OOMKilled and exit code 137
+Exit code 137 means the container was killed with SIGKILL. In Kubernetes this is usually OOMKilled: the container used more memory than its limit. Check kubectl describe pod for the reason OOMKilled. Raise the memory limit or fix the memory leak in the application.
+
+Readiness probe failing
+A Pod that is Running but not Ready receives no traffic. The readiness probe is failing. Check the probe path and port, and check how long the application needs to start. A slow application may need a larger initialDelaySeconds.
+
+Node NotReady
+A node in NotReady state has stopped reporting healthy to the control plane. Check kubelet status, disk pressure, memory pressure and network connectivity on that node. Pods on the node are rescheduled after the eviction timeout.

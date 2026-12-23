@@ -50,7 +50,10 @@ ollama run qwen3:1.7b
 **Day 18: Autonomous Research Agent**
 - Search, read, verify evidence and write a grounded report
 
-**Days 19-21: Research Agent and Capstone**
+**Day 19: LangChain DevOps Agent**
+- LangChain RAG chain and MCP-backed agent with live system tools
+
+**Days 20-21: Research Agent and Capstone**
 - AI Research Agent, deployment, capstone: Research AI Agent Platform
 
 ## Progress
@@ -74,6 +77,7 @@ ollama run qwen3:1.7b
 | [Day 16](./Day16-langgraph-approval) | LangGraph agent with human approval: a graph that pauses before every tool call | ✅ |
 | [Day 17](./Day17-crewai) | CrewAI sequential multi-agent workflow: checker, coder and reviewer with MCP tools | ✅ |
 | [Day 18](./Day18-research-agent) | Autonomous research agent: search, read, verify evidence and write a grounded report | ✅ |
+| [Day 19](./Day19-langchain) | LangChain RAG chain and MCP-backed DevOps agent with live system tools | ✅ |
 
 ## Author
 Ajit Kumar Satapathy
