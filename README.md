@@ -78,6 +78,7 @@ ollama run qwen3:1.7b
 | [Day 17](./Day17-crewai) | CrewAI sequential multi-agent workflow: checker, coder and reviewer with MCP tools | ✅ |
 | [Day 18](./Day18-research-agent) | Autonomous research agent: search, read, verify evidence and write a grounded report | ✅ |
 | [Day 19](./Day19-langchain) | LangChain RAG chain and MCP-backed DevOps agent with live system tools | ✅ |
+| [Day 20](./Day20-Ai-Agent-Deployment) | Deployment: the agent as a FastAPI service in Docker with health checks, rate limit, retry and timeout | ✅ |
 
 ## Author
 Ajit Kumar Satapathy

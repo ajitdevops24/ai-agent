@@ -1,0 +1,6 @@
+fastapi[standard]
+langchain
+langchain-ollama
+python-dotenv
+httpx
+tenacity
