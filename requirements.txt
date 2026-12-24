@@ -12,3 +12,5 @@ chromadb
 ollama
 requests
 beautifulsoup4
+fastapi
+uvicorn
