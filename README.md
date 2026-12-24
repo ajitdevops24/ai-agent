@@ -79,6 +79,7 @@ ollama run qwen3:1.7b
 | [Day 18](./Day18-research-agent) | Autonomous research agent: search, read, verify evidence and write a grounded report | ✅ |
 | [Day 19](./Day19-langchain) | LangChain RAG chain and MCP-backed DevOps agent with live system tools | ✅ |
 | [Day 20](./Day20-Ai-Agent-Deployment) | Deployment: the agent as a FastAPI service in Docker with health checks, rate limit, retry and timeout | ✅ |
+| [Day 21](./Day21-devops-assistant) | Capstone: a web page on the agent API with live tool trace, MCP tools, runbook RAG and an evaluation | ✅ |
 
 ## Author
 Ajit Kumar Satapathy

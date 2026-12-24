@@ -1,0 +1,19 @@
+Monitoring and Alert Runbook
+
+High error rate alert
+The alert fires when more than five percent of requests return HTTP 5xx. First check whether a deployment happened just before the alert. If it did, consider a rollback. If not, check the logs of the failing service and the health of its database and other dependencies.
+
+HTTP 502 Bad Gateway
+A 502 means the proxy or load balancer received an invalid response from the backend, or no response at all. Check that the backend Pods are Ready, that the service port matches the container port, and that the backend did not crash or restart.
+
+HTTP 429 Too Many Requests
+The client is sending more requests than the rate limit allows. Check which client causes the traffic, whether a retry loop is making it worse, and whether the limit needs to be raised for a valid use.
+
+High CPU usage
+Find out which Pod or process uses the CPU. A sudden rise after a release points to a code change. A slow rise points to growing traffic. Scale the Deployment out while you investigate, using kubectl scale.
+
+Disk almost full
+Check which directory uses the space with the du command. Typical causes are logs that are never rotated, old container images, and temporary files. Clean up, enable log rotation, and add an alert at eighty percent usage.
+
+Latency increased
+Compare the latency of each service on the dashboard to find the slow one. Check its database queries, its connection pool and its calls to other services. A full connection pool shows up as many requests waiting for a connection.

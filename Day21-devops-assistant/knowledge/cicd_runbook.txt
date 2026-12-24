@@ -1,0 +1,16 @@
+CI/CD and Deployment Runbook
+
+Pipeline fails at the build stage
+Read the first error in the build log, not the last one. Typical causes are a dependency version that changed, a missing build tool, a typo in a Dockerfile instruction, and a cache that is out of date. Rerun the job with the cache cleared to rule out a stale cache.
+
+Pipeline fails at the test stage
+Check whether the failure is a real test failure or a flaky test that passes when run again. Look for tests that depend on time, on the order of other tests, or on an external service. Fix flaky tests, do not just rerun them until they pass.
+
+Pipeline fails when pushing the image
+An authentication error such as denied or unauthorized means the registry credentials are missing or expired. Check the CI secret that holds the registry token, and rotate it if it has expired. Never print the token in the job log.
+
+Rolling back a bad deployment
+If a new version causes errors, roll back first and investigate afterwards. In Kubernetes run kubectl rollout undo deployment followed by the deployment name. Check kubectl rollout status to confirm the old version is running again. Then compare the release changes to find the cause.
+
+Deployment check after a release
+After every deployment, verify that all Pods are Ready, check the error rate and the latency on the dashboard for ten minutes, and confirm the health endpoint returns HTTP 200. Record the release version and the time in the change log.

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="app-shell">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <div>
+                    <h1>DevOps Assistant</h1>
+                    <p>Live system checks and runbook answers</p>
+                </div>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                <span>Ready</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="eyebrow">MCP TOOLS + RUNBOOK RAG</div>
+                <h2>Ask about your system <span>and your runbooks.</span></h2>
+                <p class="hero-text">
+                    The assistant checks RAM, disk and ports through MCP, and answers how-to
+                    questions from the Docker, Kubernetes and Linux runbooks. Every tool call is shown.
+                </p>
+            </section>
+
+            <section class="research-card">
+                <label for="topic">Your question</label>
+                <textarea id="topic" placeholder="Example: How much disk space is free, and how do I free up Docker disk space?"></textarea>
+
+                <div class="input-footer">
+                    <span id="characterCount">0 characters</span>
+                    <button id="researchButton"><span>✦</span> Ask</button>
+                </div>
+            </section>
+
+            <section class="capabilities">
+                <div class="capability">
+                    <span class="capability-icon">◇</span>
+                    <div><strong>Live checks</strong><small>RAM, disk, ports (MCP)</small></div>
+                </div>
+                <div class="capability">
+                    <span class="capability-icon">▤</span>
+                    <div><strong>Runbooks</strong><small>Docker, Kubernetes, Linux (RAG)</small></div>
+                </div>
+                <div class="capability">
+                    <span class="capability-icon">◌</span>
+                    <div><strong>Tool trace</strong><small>Every call is shown</small></div>
+                </div>
+                <div class="capability">
+                    <span class="capability-icon">✓</span>
+                    <div><strong>Grounded</strong><small>Answers come from tools</small></div>
+                </div>
+            </section>
+
+            <section id="progressSection" class="result-card hidden">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">ASSISTANT ACTIVITY</span>
+                        <h3>Working on your question</h3>
+                    </div>
+                    <div id="researchSpinner" class="spinner"></div>
+                </div>
+                <div class="progress-line">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+                <div id="status" class="research-status">Preparing...</div>
+                <div id="activity" class="activity-list"></div>
+            </section>
+
+            <section id="resultSection" class="result-section hidden">
+                <div class="report-header">
+                    <div>
+                        <span class="report-label">ASSISTANT ANSWER</span>
+                        <h1>Answer</h1>
+                    </div>
+                    <div class="report-status">✓ Completed</div>
+                </div>
+                <div id="reportContent" class="report-content"></div>
+            </section>
+
+            <div id="error" class="error-message hidden"></div>
+        </main>
+
+        <footer>MCP tools and runbook RAG, served from Docker</footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
